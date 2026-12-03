@@ -27,3 +27,19 @@ header a {
   text-decoration: none;
   font-weight: bold;
 }
+
+header nav {
+  display: flex;
+  gap: 1.5rem;
+}
+
+#inicio {
+  min-height: 70vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 2rem 5%;
+}
+
