@@ -1,45 +1,50 @@
+/* Define variáveis de cores reutilizáveis em todo o CSS. */
 :root {
-  --cor-principal: #2f5d50;
-  --cor-fundo: #f5f1e8;
-  --cor-texto: #26332e;
-  --cor-destaque: #d4a94f;
+  --cor-principal: #2f5d50; /* Verde usado como cor principal. */
+  --cor-fundo: #f5f1e8; /* Tom claro usado no fundo da página. */
+  --cor-texto: #26332e; /* Cor padrão dos textos. */
+  --cor-destaque: #d4a94f; /* Cor de destaque, como detalhes e botões. */
 }
 
+/* Define os estilos gerais da página. */
 body {
-  margin: 0;
-  font-family: Arial, sans-serif;
-  background-color: var(--cor-fundo);
-  color: var(--cor-texto);
-  line-height: 1.6;
+  margin: 0; /* Remove a margem padrão do navegador. */
+  font-family: Arial, sans-serif; /* Define a família de fontes. */
+  background-color: var(--cor-fundo); /* Usa a variável de cor do fundo. */
+  color: var(--cor-texto); /* Define a cor padrão dos textos. */
+  line-height: 1.6; /* Aumenta o espaço entre as linhas para facilitar a leitura. */
 }
 
+/* Organiza o conteúdo do cabeçalho. */
 header {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  padding: 1rem 5%;
-  background-color: var(--cor-principal);
-  color: white;
+  display: flex; /* Coloca os elementos do cabeçalho em uma linha flexível. */
+  justify-content: space-between; /* Separa os elementos para lados opostos. */
+  align-items: center; /* Alinha os elementos verticalmente ao centro. */
+  padding: 1rem 5%; /* Adiciona espaço interno vertical e horizontal. */
+  background-color: var(--cor-principal); /* Aplica a cor principal ao fundo. */
+  color: white; /* Define o texto do cabeçalho como branco. */
 }
 
+/* Estiliza os links que estão dentro do cabeçalho. */
 header a {
-  color: inherit;
-  text-decoration: none;
-  font-weight: bold;
+  color: inherit; /* Faz os links herdarem a cor do cabeçalho. */
+  text-decoration: none; /* Remove o sublinhado dos links. */
+  font-weight: bold; /* Deixa o texto dos links em negrito. */
 }
 
+/* Organiza os links do menu de navegação. */
 header nav {
-  display: flex;
-  gap: 1.5rem;
+  display: flex; /* Coloca os links do menu em uma linha. */
+  gap: 1.5rem; /* Define o espaço entre os links. */
 }
 
+/* Estiliza a seção inicial identificada pelo id="inicio". */
 #inicio {
-  min-height: 70vh;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: center;
-  text-align: center;
-  padding: 2rem 5%;
+  min-height: 70vh; /* Define uma altura mínima de 70% da área visível da tela. */
+  display: flex; /* Ativa o Flexbox para organizar os elementos da seção. */
+  flex-direction: column; /* Coloca os elementos em uma coluna. */
+  justify-content: center; /* Centraliza os elementos verticalmente. */
+  align-items: center; /* Centraliza os elementos horizontalmente. */
+  text-align: center; /* Centraliza o texto. */
+  padding: 2rem 5%; /* Adiciona espaço interno à seção. */
 }
-
