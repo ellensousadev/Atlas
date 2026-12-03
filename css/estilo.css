@@ -1,0 +1,29 @@
+:root {
+  --cor-principal: #2f5d50;
+  --cor-fundo: #f5f1e8;
+  --cor-texto: #26332e;
+  --cor-destaque: #d4a94f;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: var(--cor-fundo);
+  color: var(--cor-texto);
+  line-height: 1.6;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 5%;
+  background-color: var(--cor-principal);
+  color: white;
+}
+
+header a {
+  color: inherit;
+  text-decoration: none;
+  font-weight: bold;
+}
