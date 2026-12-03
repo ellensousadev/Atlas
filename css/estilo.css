@@ -67,3 +67,14 @@ header nav {
   border-radius: 0.5rem; /* Arredonda os cantos; altere o valor para mais ou menos arredondamento. */
   font-weight: bold; /* Deixa o texto em negrito. */
 }
+
+#destinos {
+  padding: 3rem 5%; /* Espaçamento interno; altere os valores para ajustar o espaço vertical e lateral. */
+}
+
+#brasil {
+  border: 1px solid #d4a94f; /* Borda do cartão; altere espessura, estilo ou cor. */
+  padding: 1.5rem; /* Espaço interno; aumente ou reduza para ajustar o cartão. */
+  border-radius: 0.75rem; /* Arredondamento dos cantos; altere o valor. */
+  background-color: white; /* Fundo do cartão; pode usar outra cor com bom contraste. */
+}
