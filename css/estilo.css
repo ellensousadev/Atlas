@@ -1,89 +1,246 @@
-/* Define variáveis de cores reutilizáveis em todo o CSS. */
 :root {
-  --cor-principal: #2f5d50; /* Verde usado como cor principal. */
-  --cor-fundo: #f5f1e8; /* Tom claro usado no fundo da página. */
-  --cor-texto: #26332e; /* Cor padrão dos textos. */
-  --cor-destaque: #d4a94f; /* Cor de destaque, como detalhes e botões. */
+  --azul-profundo: #071a33;
+  --azul-escuro: #0d2b50;
+  --azul: #1769aa;
+  --azul-neon: #36d9ff;
+  --dourado: #d8ad58;
+  --amarelo-neon: #f5ed45;
+  --creme: #f4f1e8;
+  --branco: #ffffff;
+  --texto: #172638;
 }
 
-/* Define os estilos gerais da página. */
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
 body {
-  margin: 0; /* Remove a margem padrão do navegador. */
-  font-family: Arial, sans-serif; /* Define a família de fontes. */
-  background-color: var(--cor-fundo); /* Usa a variável de cor do fundo. */
-  color: var(--cor-texto); /* Define a cor padrão dos textos. */
-  line-height: 1.6; /* Aumenta o espaço entre as linhas para facilitar a leitura. */
+  margin: 0;
+  font-family: "Trebuchet MS", Arial, sans-serif;
+  background-color: var(--creme);
+  color: var(--texto);
+  line-height: 1.6;
 }
 
-/* Organiza o conteúdo do cabeçalho. */
-header {
-  display: flex; /* Coloca os elementos do cabeçalho em uma linha flexível. */
-  justify-content: space-between; /* Separa os elementos para lados opostos. */
-  align-items: center; /* Alinha os elementos verticalmente ao centro. */
-  padding: 1rem 5%; /* Adiciona espaço interno vertical e horizontal. */
-  background-color: var(--cor-principal); /* Aplica a cor principal ao fundo. */
-  color: white; /* Define o texto do cabeçalho como branco. */
+a {
+  color: inherit;
 }
 
-/* Estiliza os links que estão dentro do cabeçalho. */
-header a {
-  color: inherit; /* Faz os links herdarem a cor do cabeçalho. */
-  text-decoration: none; /* Remove o sublinhado dos links. */
-  font-weight: bold; /* Deixa o texto dos links em negrito. */
+a:focus-visible {
+  outline: 3px solid var(--amarelo-neon);
+  outline-offset: 4px;
 }
 
-/* Organiza os links do menu de navegação. */
-header nav {
-  display: flex; /* Coloca os links do menu em uma linha. */
-  gap: 1.5rem; /* Define o espaço entre os links. */
+.cabecalho {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1.5rem;
+  padding: 1rem 8%;
+  background-color: var(--azul-profundo);
+  color: var(--branco);
 }
 
-/* Estiliza a seção inicial identificada pelo id="inicio". */
-#inicio {
-  min-height: 70vh; /* Define uma altura mínima de 70% da área visível da tela. */
-  display: flex; /* Ativa o Flexbox para organizar os elementos da seção. */
-  flex-direction: column; /* Coloca os elementos em uma coluna. */
-  justify-content: center; /* Centraliza os elementos verticalmente. */
-  align-items: center; /* Centraliza os elementos horizontalmente. */
-  text-align: center; /* Centraliza o texto. */
-  padding: 2rem 5%; /* Adiciona espaço interno à seção. */
+.logo {
+  color: var(--branco);
+  font-size: 1.7rem;
+  font-weight: bold;
+  letter-spacing: 0.12rem;
+  text-decoration: none;
 }
 
-#inicio h1 {
-  font-size: 2rem; /* Tamanho do título; altere para deixá-lo maior ou menor. */
+.logo span {
+  color: var(--dourado);
 }
 
-#inicio p {
-  max-width: 42rem; /* Limita a largura do parágrafo; altere o valor para deixar o texto mais estreito ou mais largo. */
+.menu {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
 }
 
-#inicio > a {
-  display: inline-block; /* Permite aplicar espaçamento ao link como um botão. */
-  margin-top: 1rem; /* Afasta o botão do parágrafo; altere para ajustar a distância. */
-  padding: 0.75rem 1.5rem; /* Espaço interno: primeiro vertical, depois horizontal. */
-  background-color: var(--cor-principal); /* Cor de fundo; altere a variável em :root. */
-  color: white; /* Cor do texto; pode ser trocada por outra cor com bom contraste. */
-  text-decoration: none; /* Remove o sublinhado do link. */
-  border-radius: 0.5rem; /* Arredonda os cantos; altere o valor para mais ou menos arredondamento. */
-  font-weight: bold; /* Deixa o texto em negrito. */
+.menu a {
+  color: var(--branco);
+  text-decoration: none;
 }
 
-#destinos {
-  padding: 3rem 5%; /* Espaçamento interno; altere os valores para ajustar o espaço vertical e lateral. */
+.menu a:hover,
+.menu a:focus-visible {
+  color: var(--azul-neon);
 }
 
-#brasil {
-  max-width: 38rem; /* Limita a largura máxima do cartão. */
-  margin: 1.5rem auto 0; /* Espaço acima e centralização horizontal. */
-  border: 1px solid var(--cor-destaque); /* Borda na cor de destaque. */
-  padding: 1.5rem; /* Espaço interno do cartão. */
-  border-radius: 0.75rem; /* Arredonda os cantos. */
-  background-color: white; /* Fundo do cartão. */
+.inicio {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  min-height: 75vh;
+  padding: 5rem 8%;
+  background: linear-gradient(135deg, var(--azul-profundo), var(--azul-escuro));
+  color: var(--branco);
 }
 
-footer {
-  background-color: var(--cor-principal); /* Fundo verde; altere a variável em :root para mudar a cor. */
-  color: white; /* Texto branco para contrastar com o fundo. */
-  text-align: center; /* Centraliza o texto do rodapé. */
-  padding: 1rem 5%; /* Espaçamento interno; ajuste os valores conforme necessário. */
+.sobretitulo {
+  margin: 0 0 0.75rem;
+  color: var(--dourado);
+  font-size: 0.8rem;
+  font-weight: bold;
+  letter-spacing: 0.15rem;
+}
+
+.inicio h1 {
+  max-width: 48rem;
+  margin: 0;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(2.5rem, 6vw, 5rem);
+  line-height: 1.1;
+}
+
+.inicio h1 span {
+  color: var(--azul-neon);
+}
+
+.descricao {
+  max-width: 38rem;
+  margin: 1.5rem 0;
+  font-size: 1.1rem;
+}
+
+.botao {
+  display: inline-block;
+  padding: 0.85rem 1.4rem;
+  border: 2px solid var(--dourado);
+  border-radius: 0.4rem;
+  background-color: var(--dourado);
+  color: var(--azul-profundo);
+  font-weight: bold;
+  text-decoration: none;
+  transition: background-color 0.2s ease;
+}
+
+.botao:hover {
+  background-color: var(--amarelo-neon);
+}
+
+.secao {
+  padding: 4rem 8%;
+}
+
+.secao h2 {
+  margin: 0 0 0.75rem;
+  color: var(--azul-profundo);
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(1.8rem, 4vw, 2.8rem);
+  line-height: 1.2;
+}
+
+.cartoes-missao,
+.cartoes-paises {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  margin-top: 2rem;
+}
+
+.cartao-missao,
+.cartao-pais {
+  flex: 1 1 15rem;
+  min-width: 0;
+  padding: 1.5rem;
+  border: 1px solid #d8dfe5;
+  border-radius: 0.75rem;
+  background-color: var(--branco);
+}
+
+.cartao-missao h3,
+.cartao-pais h3 {
+  margin: 0.5rem 0;
+  color: var(--azul-escuro);
+}
+
+.icone {
+  color: var(--azul);
+  font-size: 2rem;
+}
+
+.paises {
+  background-color: #e8eef3;
+}
+
+.bandeira {
+  font-size: 2.5rem;
+}
+
+.link-pais {
+  display: inline-block;
+  margin-top: 0.5rem;
+  color: var(--azul);
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.link-pais:hover,
+.link-pais:focus-visible {
+  color: var(--azul-escuro);
+  text-decoration: underline;
+}
+
+.rodape {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  padding: 1.5rem 8%;
+  background-color: var(--azul-profundo);
+  color: var(--branco);
+}
+
+.rodape p {
+  margin: 0;
+}
+
+@media (max-width: 600px) {
+  .cabecalho {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .menu {
+    gap: 1rem;
+  }
+
+  .inicio {
+    min-height: auto;
+    padding-top: 4rem;
+    padding-bottom: 4rem;
+  }
+
+  .secao {
+    padding: 3rem 6%;
+  }
+
+  .rodape {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+  }
 }
