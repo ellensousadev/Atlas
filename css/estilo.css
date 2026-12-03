@@ -48,3 +48,22 @@ header nav {
   text-align: center; /* Centraliza o texto. */
   padding: 2rem 5%; /* Adiciona espaço interno à seção. */
 }
+
+#inicio h1 {
+  font-size: 2rem; /* Tamanho do título; altere para deixá-lo maior ou menor. */
+}
+
+#inicio p {
+  max-width: 42rem; /* Limita a largura do parágrafo; altere o valor para deixar o texto mais estreito ou mais largo. */
+}
+
+#inicio > a {
+  display: inline-block; /* Permite aplicar espaçamento ao link como um botão. */
+  margin-top: 1rem; /* Afasta o botão do parágrafo; altere para ajustar a distância. */
+  padding: 0.75rem 1.5rem; /* Espaço interno: primeiro vertical, depois horizontal. */
+  background-color: var(--cor-principal); /* Cor de fundo; altere a variável em :root. */
+  color: white; /* Cor do texto; pode ser trocada por outra cor com bom contraste. */
+  text-decoration: none; /* Remove o sublinhado do link. */
+  border-radius: 0.5rem; /* Arredonda os cantos; altere o valor para mais ou menos arredondamento. */
+  font-weight: bold; /* Deixa o texto em negrito. */
+}
