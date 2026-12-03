@@ -3,43 +3,96 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-  <title>ATLAS — Ouse ir!</title>
+  <meta name="description" content="Explore países, culturas e destinos com o ATLAS.">
+  <title>ATLAS | Explore o mundo</title>
   <link rel="stylesheet" href="css/estilo.css">
 </head>
-
 <body>
-  <header>
-    <a href="index.html" aria-label="ATLAS — Página inicial">
-      ATLAS
-    </a>
+  <header class="cabecalho">
+    <a class="logo" href="index.html">ATLAS<span>.</span></a>
 
     <nav aria-label="Navegação principal">
-      <a href="#inicio">Início</a>
-      <a href="#destinos">Destinos</a>
+      <ul class="menu">
+        <li><a href="#inicio">Início</a></li>
+        <li><a href="#missoes">Missões</a></li>
+        <li><a href="#paises">Países</a></li>
+      </ul>
     </nav>
   </header>
 
   <main>
-    <section id="inicio">
-      <h1>ATLAS — Ouse ir!</h1>
-      <p>Explore o mundo. Conheça lugares, culturas e histórias.</p>
-      <a href="#destinos">Começar a explorar</a>
+    <section class="inicio" id="inicio">
+      <p class="sobretitulo">SEU PASSAPORTE PARA O CONHECIMENTO</p>
+      <h1>O mundo é grande.<br><span>Sua jornada começa aqui.</span></h1>
+      <p class="descricao">
+        Explore países, descubra culturas e transforme cada aprendizado
+        em uma nova conquista.
+      </p>
+      <a class="botao" href="#paises">Começar a explorar</a>
     </section>
 
-    <section id="destinos">
-      <h2>Escolha seu primeiro destino</h2>
+    <section class="secao missoes" id="missoes">
+      <p class="sobretitulo">APRENDA EXPLORANDO</p>
+      <h2>Uma jornada de descobertas</h2>
+      <p>
+        Complete missões, acumule experiência e avance na sua jornada
+        pelo mundo.
+      </p>
 
-      <article id="brasil">
-        <h3>Brasil</h3>
-        <p>Comece sua jornada explorando o Brasil.</p>
-        <a href="paises/brasil.html">Explorar o Brasil</a>
-      </article>
+      <div class="cartoes-missao">
+        <article class="cartao-missao">
+          <span class="icone" aria-hidden="true">✦</span>
+          <h3>Complete missões</h3>
+          <p>Aprenda sobre geografia, história e cultura.</p>
+        </article>
+
+        <article class="cartao-missao">
+          <span class="icone" aria-hidden="true">✧</span>
+          <h3>Ganhe experiência</h3>
+          <p>Acumule XP a cada etapa concluída.</p>
+        </article>
+
+        <article class="cartao-missao">
+          <span class="icone" aria-hidden="true">◇</span>
+          <h3>Explore novos países</h3>
+          <p>Use suas conquistas para continuar a jornada.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="secao paises" id="paises">
+      <p class="sobretitulo">ESCOLHA SEU DESTINO</p>
+      <h2>Por onde vamos começar?</h2>
+      <p>Três países para dar início à sua exploração.</p>
+
+      <div class="cartoes-paises">
+        <article class="cartao-pais">
+          <div class="bandeira" aria-hidden="true">🇧🇷</div>
+          <h3>Brasil</h3>
+          <p>Conheça a diversidade de paisagens, povos e culturas brasileiras.</p>
+          <a class="link-pais" href="paises/brasil.html">Explorar país <span aria-hidden="true">→</span></a>
+        </article>
+
+        <article class="cartao-pais">
+          <div class="bandeira" aria-hidden="true">🇺🇸</div>
+          <h3>Estados Unidos</h3>
+          <p>Descubra regiões, cidades e diferentes aspectos da vida americana.</p>
+          <a class="link-pais" href="paises/estados-unidos.html">Explorar país <span aria-hidden="true">→</span></a>
+        </article>
+
+        <article class="cartao-pais">
+          <div class="bandeira" aria-hidden="true">🇮🇱</div>
+          <h3>Israel</h3>
+          <p>Explore a geografia, a história e as culturas desta região.</p>
+          <a class="link-pais" href="paises/israel.html">Explorar país <span aria-hidden="true">→</span></a>
+        </article>
+      </div>
     </section>
   </main>
 
-  <footer>
-    <p>ATLAS — Ouse ir!</p>
+  <footer class="rodape">
+    <a class="logo" href="index.html">ATLAS<span>.</span></a>
+    <p>Uma jornada de conhecimento pelo mundo.</p>
   </footer>
 </body>
 </html>
