@@ -73,8 +73,17 @@ header nav {
 }
 
 #brasil {
-  border: 1px solid #d4a94f; /* Borda do cartão; altere espessura, estilo ou cor. */
-  padding: 1.5rem; /* Espaço interno; aumente ou reduza para ajustar o cartão. */
-  border-radius: 0.75rem; /* Arredondamento dos cantos; altere o valor. */
-  background-color: white; /* Fundo do cartão; pode usar outra cor com bom contraste. */
+  max-width: 38rem; /* Limita a largura máxima do cartão. */
+  margin: 1.5rem auto 0; /* Espaço acima e centralização horizontal. */
+  border: 1px solid var(--cor-destaque); /* Borda na cor de destaque. */
+  padding: 1.5rem; /* Espaço interno do cartão. */
+  border-radius: 0.75rem; /* Arredonda os cantos. */
+  background-color: white; /* Fundo do cartão. */
+}
+
+footer {
+  background-color: var(--cor-principal); /* Fundo verde; altere a variável em :root para mudar a cor. */
+  color: white; /* Texto branco para contrastar com o fundo. */
+  text-align: center; /* Centraliza o texto do rodapé. */
+  padding: 1rem 5%; /* Espaçamento interno; ajuste os valores conforme necessário. */
 }
