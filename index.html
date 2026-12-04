@@ -3,96 +3,310 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Explore países, culturas e destinos com o ATLAS.">
-  <title>ATLAS | Explore o mundo</title>
+  <meta
+    name="description"
+    content="ATLAS — Ouse ir! Aprenda, cumpra missões e explore o mundo."
+  >
+  <title>ATLAS — Ouse ir!</title>
   <link rel="stylesheet" href="css/estilo.css">
 </head>
+
 <body>
   <header class="cabecalho">
-    <a class="logo" href="index.html">ATLAS<span>.</span></a>
+    <a class="marca" href="index.html" aria-label="ATLAS — página inicial">
+      <span class="marca-simbolo">A</span>
+      <span>ATLAS<span class="marca-ponto">.</span></span>
+    </a>
 
-    <nav aria-label="Navegação principal">
-      <ul class="menu">
-        <li><a href="#inicio">Início</a></li>
-        <li><a href="#missoes">Missões</a></li>
-        <li><a href="#paises">Países</a></li>
-      </ul>
+    <nav class="navegacao" aria-label="Navegação principal">
+      <a href="#como-funciona">Como funciona</a>
+      <a href="#missoes">Missões</a>
+      <a href="#destinos">Destinos</a>
     </nav>
+
+    <a class="botao botao-contorno" href="#missoes">Começar</a>
   </header>
 
   <main>
-    <section class="inicio" id="inicio">
-      <p class="sobretitulo">SEU PASSAPORTE PARA O CONHECIMENTO</p>
-      <h1>O mundo é grande.<br><span>Sua jornada começa aqui.</span></h1>
-      <p class="descricao">
-        Explore países, descubra culturas e transforme cada aprendizado
-        em uma nova conquista.
-      </p>
-      <a class="botao" href="#paises">Começar a explorar</a>
+    <section class="hero">
+      <div class="hero-conteudo">
+        <p class="etiqueta">APRENDER • CONQUISTAR • EXPLORAR</p>
+
+        <h1>O mundo é grande.<br><span>Vá além.</span></h1>
+
+        <p class="hero-descricao">
+          Transforme pequenas conquistas em grandes descobertas.
+          Cumpra missões, ganhe XP e prepare-se para explorar o mundo.
+        </p>
+
+        <div class="hero-acoes">
+          <a class="botao botao-principal" href="#missoes">
+            Começar minha jornada <span aria-hidden="true">↗</span>
+          </a>
+          <a class="link-simples" href="#como-funciona">
+            Conhecer o ATLAS
+          </a>
+        </div>
+
+        <p class="nota-simulacao">
+          Uma jornada de aprendizagem em formato de jogo.
+        </p>
+      </div>
+
+      <div class="hero-visual" aria-label="Painel demonstrativo de progresso">
+        <div class="orbita orbita-externa"></div>
+        <div class="orbita orbita-interna"></div>
+
+        <div class="cartao-progresso">
+          <p class="cartao-legenda">SEU PROGRESSO</p>
+          <div class="progresso-topo">
+            <span class="nivel">NÍVEL 1</span>
+            <span class="nivel-nome">Explorador iniciante</span>
+          </div>
+
+          <div class="xp-linha">
+            <span>XP</span>
+            <strong>0 <small>/ 100</small></strong>
+          </div>
+
+          <div
+            class="barra-progresso"
+            role="progressbar"
+            aria-label="Progresso demonstrativo de XP"
+            aria-valuemin="0"
+            aria-valuemax="100"
+            aria-valuenow="0"
+          >
+            <span></span>
+          </div>
+
+          <div class="cartao-rodape">
+            <span>Próximo nível</span>
+            <span>100 XP</span>
+          </div>
+        </div>
+
+        <div class="selo selo-xp">
+          <span class="selo-icone">✦</span>
+          <span><strong>+ XP</strong><small>cada missão</small></span>
+        </div>
+
+        <div class="selo selo-mundo">
+          <span class="selo-icone">◎</span>
+          <span><strong>30 países</strong><small>para descobrir</small></span>
+        </div>
+
+        <div class="estrela estrela-um">✦</div>
+        <div class="estrela estrela-dois">✧</div>
+      </div>
     </section>
 
-    <section class="secao missoes" id="missoes">
-      <p class="sobretitulo">APRENDA EXPLORANDO</p>
-      <h2>Uma jornada de descobertas</h2>
-      <p>
-        Complete missões, acumule experiência e avance na sua jornada
-        pelo mundo.
-      </p>
+    <section class="jornada secao" id="como-funciona">
+      <div class="titulo-secao">
+        <p class="etiqueta">SUA JORNADA</p>
+        <h2>Um passo de cada vez.</h2>
+        <p>Seu progresso começa com uma missão simples.</p>
+      </div>
 
-      <div class="cartoes-missao">
-        <article class="cartao-missao">
-          <span class="icone" aria-hidden="true">✦</span>
-          <h3>Complete missões</h3>
-          <p>Aprenda sobre geografia, história e cultura.</p>
+      <div class="jornada-etapas">
+        <article class="etapa">
+          <span class="etapa-numero">01</span>
+          <span class="etapa-icone" aria-hidden="true">✓</span>
+          <h3>Cumpra missões</h3>
+          <p>Realize tarefas de foco, hábitos e aprendizagem.</p>
         </article>
 
-        <article class="cartao-missao">
-          <span class="icone" aria-hidden="true">✧</span>
-          <h3>Ganhe experiência</h3>
-          <p>Acumule XP a cada etapa concluída.</p>
+        <span class="etapa-seta" aria-hidden="true">→</span>
+
+        <article class="etapa">
+          <span class="etapa-numero">02</span>
+          <span class="etapa-icone" aria-hidden="true">✦</span>
+          <h3>Ganhe XP</h3>
+          <p>Conquiste pontos ao concluir suas atividades.</p>
         </article>
 
-        <article class="cartao-missao">
-          <span class="icone" aria-hidden="true">◇</span>
-          <h3>Explore novos países</h3>
-          <p>Use suas conquistas para continuar a jornada.</p>
+        <span class="etapa-seta" aria-hidden="true">→</span>
+
+        <article class="etapa">
+          <span class="etapa-numero">03</span>
+          <span class="etapa-icone" aria-hidden="true">◈</span>
+          <h3>Desbloqueie destinos</h3>
+          <p>Use a moeda virtual fictícia para liberar países.</p>
+        </article>
+
+        <span class="etapa-seta" aria-hidden="true">→</span>
+
+        <article class="etapa">
+          <span class="etapa-numero">04</span>
+          <span class="etapa-icone" aria-hidden="true">⌖</span>
+          <h3>Explore o mundo</h3>
+          <p>Descubra países, categorias e novas culturas.</p>
         </article>
       </div>
     </section>
 
-    <section class="secao paises" id="paises">
-      <p class="sobretitulo">ESCOLHA SEU DESTINO</p>
-      <h2>Por onde vamos começar?</h2>
-      <p>Três países para dar início à sua exploração.</p>
+    <section class="missoes secao" id="missoes">
+      <div class="titulo-secao titulo-com-acao">
+        <div>
+          <p class="etiqueta">COMECE POR AQUI</p>
+          <h2>Pequenas missões.<br>Grandes conquistas.</h2>
+          <p>Escolha uma atividade para dar o primeiro passo.</p>
+        </div>
 
-      <div class="cartoes-paises">
-        <article class="cartao-pais">
-          <div class="bandeira" aria-hidden="true">🇧🇷</div>
-          <h3>Brasil</h3>
-          <p>Conheça a diversidade de paisagens, povos e culturas brasileiras.</p>
-          <a class="link-pais" href="paises/brasil.html">Explorar país <span aria-hidden="true">→</span></a>
+        <span class="tag-demo">EXEMPLOS DE MISSÕES</span>
+      </div>
+
+      <div class="grade-missoes">
+        <article class="cartao-missao">
+          <div class="missao-topo">
+            <span class="missao-icone icone-azul" aria-hidden="true">◷</span>
+            <span class="recompensa">+20 XP</span>
+          </div>
+          <p class="missao-tipo">FOCO</p>
+          <h3>15 minutos de foco</h3>
+          <p>Dedique um pequeno período a uma tarefa importante.</p>
+          <a href="#aviso-missoes" class="missao-link">
+            Ver missão <span aria-hidden="true">↗</span>
+          </a>
         </article>
 
-        <article class="cartao-pais">
-          <div class="bandeira" aria-hidden="true">🇺🇸</div>
-          <h3>Estados Unidos</h3>
-          <p>Descubra regiões, cidades e diferentes aspectos da vida americana.</p>
-          <a class="link-pais" href="paises/estados-unidos.html">Explorar país <span aria-hidden="true">→</span></a>
+        <article class="cartao-missao">
+          <div class="missao-topo">
+            <span class="missao-icone icone-dourado" aria-hidden="true">☼</span>
+            <span class="recompensa">+15 XP</span>
+          </div>
+          <p class="missao-tipo">HÁBITO</p>
+          <h3>Organize seu espaço</h3>
+          <p>Prepare o ambiente para facilitar sua próxima atividade.</p>
+          <a href="#aviso-missoes" class="missao-link">
+            Ver missão <span aria-hidden="true">↗</span>
+          </a>
         </article>
 
-        <article class="cartao-pais">
-          <div class="bandeira" aria-hidden="true">🇮🇱</div>
-          <h3>Israel</h3>
-          <p>Explore a geografia, a história e as culturas desta região.</p>
-          <a class="link-pais" href="paises/israel.html">Explorar país <span aria-hidden="true">→</span></a>
+        <article class="cartao-missao">
+          <div class="missao-topo">
+            <span class="missao-icone icone-verde" aria-hidden="true">⌁</span>
+            <span class="recompensa">+25 XP</span>
+          </div>
+          <p class="missao-tipo">APRENDIZAGEM</p>
+          <h3>Aprenda algo novo</h3>
+          <p>Estude um conceito e registre o que descobriu.</p>
+          <a href="#aviso-missoes" class="missao-link">
+            Ver missão <span aria-hidden="true">↗</span>
+          </a>
         </article>
       </div>
+
+      <p class="aviso-demo" id="aviso-missoes">
+        As missões e recompensas acima são exemplos visuais. A conclusão e o cálculo de XP serão implementados
+        em uma etapa futura.
+      </p>
+    </section>
+
+    <section class="destinos secao" id="destinos">
+      <div class="titulo-secao titulo-com-acao">
+        <div>
+          <p class="etiqueta">SEU PRÓXIMO DESTINO</p>
+          <h2>O mundo espera por você.</h2>
+          <p>Complete missões para avançar na jornada de exploração.</p>
+        </div>
+        <span class="tag-demo">DESTINOS DEMONSTRATIVOS</span>
+      </div>
+
+      <div class="grade-destinos">
+        <article class="cartao-destino destino-brasil">
+          <span class="destino-status">BLOQUEADO</span>
+          <div class="destino-conteudo">
+            <p>AMÉRICA DO SUL</p>
+            <h3>Brasil</h3>
+            <span class="destino-custo">◈ 100 moedas virtuais</span>
+          </div>
+          <span class="destino-fechadura" aria-hidden="true">⌑</span>
+        </article>
+
+        <article class="cartao-destino destino-japao">
+          <span class="destino-status">BLOQUEADO</span>
+          <div class="destino-conteudo">
+            <p>ÁSIA</p>
+            <h3>Japão</h3>
+            <span class="destino-custo">◈ 250 moedas virtuais</span>
+          </div>
+          <span class="destino-fechadura" aria-hidden="true">⌑</span>
+        </article>
+
+        <article class="cartao-destino destino-egito">
+          <span class="destino-status">BLOQUEADO</span>
+          <div class="destino-conteudo">
+            <p>ÁFRICA</p>
+            <h3>Egito</h3>
+            <span class="destino-custo">◈ 300 moedas virtuais</span>
+          </div>
+          <span class="destino-fechadura" aria-hidden="true">⌑</span>
+        </article>
+      </div>
+
+      <p class="aviso-demo">
+        Países, custos e bloqueios são exemplos de jogo. O desbloqueio no ATLAS não representa autorização legal
+        para entrar em um país.
+      </p>
+    </section>
+
+    <section class="categorias secao">
+      <div class="titulo-secao">
+        <p class="etiqueta">EXPLORE CADA DESTINO</p>
+        <h2>Descobertas em muitas direções.</h2>
+        <p>As categorias serão páginas próprias dentro de cada país.</p>
+      </div>
+
+      <div class="grade-categorias">
+        <article class="categoria">
+          <span aria-hidden="true">⌖</span>
+          <h3>Geografia</h3>
+          <p>Territórios, mapas e paisagens.</p>
+          <span class="categoria-status">Bloqueada no protótipo</span>
+        </article>
+
+        <article class="categoria">
+          <span aria-hidden="true">◷</span>
+          <h3>História</h3>
+          <p>Passado, patrimônio e acontecimentos.</p>
+          <span class="categoria-status">Bloqueada no protótipo</span>
+        </article>
+
+        <article class="categoria">
+          <span aria-hidden="true">✧</span>
+          <h3>Cultura</h3>
+          <p>Tradições, costumes e expressões.</p>
+          <span class="categoria-status">Bloqueada no protótipo</span>
+        </article>
+
+        <article class="categoria">
+          <span aria-hidden="true">◇</span>
+          <h3>Gastronomia</h3>
+          <p>Sabores, ingredientes e pratos.</p>
+          <span class="categoria-status">Bloqueada no protótipo</span>
+        </article>
+      </div>
+    </section>
+
+    <section class="chamada-final">
+      <p class="etiqueta">TODA JORNADA COMEÇA COM UM PASSO</p>
+      <h2>Pronta para sua primeira missão?</h2>
+      <p>Comece pequeno. Continue explorando.</p>
+      <a class="botao botao-principal" href="#missoes">
+        Ver missões <span aria-hidden="true">↗</span>
+      </a>
     </section>
   </main>
 
   <footer class="rodape">
-    <a class="logo" href="index.html">ATLAS<span>.</span></a>
-    <p>Uma jornada de conhecimento pelo mundo.</p>
+    <a class="marca" href="index.html">
+      <span class="marca-simbolo">A</span>
+      <span>ATLAS<span class="marca-ponto">.</span></span>
+    </a>
+
+    <p>Ouse ir! Aprenda, conquiste e explore.</p>
+    <p class="rodape-nota">Protótipo educativo. Viagens e moeda virtual são fictícias.</p>
   </footer>
 </body>
 </html>
