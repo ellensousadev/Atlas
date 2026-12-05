@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta
+    name="description"
+    content="Catálogo de países disponíveis no MVP do ATLAS."
+  >
+
+  <title>Países — ATLAS</title>
+
+  <link rel="stylesheet" href="css/estilo.css">
+</head>
+
+<body>
+  <header class="cabecalho">
+    <a class="logo" href="index.html" aria-label="ATLAS — página inicial">
+      ATLAS<span>.</span>
+    </a>
+
+    <nav class="menu-principal" aria-label="Menu principal">
+      <a href="index.html">Início</a>
+      <a href="sobre.html">Sobre o ATLAS</a>
+      <a href="explorar.html">Explorar o mundo</a>
+      <a href="#catalogo">Países</a>
+      <a href="index.html#missoes">Missões</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="apresentacao">
+      <p class="etiqueta">CATÁLOGO DO MVP</p>
+
+      <h1>Escolha seu próximo destino.</h1>
+
+      <p class="texto-apresentacao">
+        Consulte os países desta versão do ATLAS e acompanhe quais
+        destinos já estão disponíveis para explorar.
+      </p>
+    </section>
+
+    <section class="secao secao-paises" id="catalogo">
+      <div class="titulo-secao">
+        <p class="etiqueta">PAÍSES DO MVP</p>
+        <h2>Brasil e Estados Unidos</h2>
+        <p>
+          O catálogo inicial conta com dois países. O status indica
+          se o conteúdo está disponível na jornada.
+        </p>
+      </div>
+
+      <div class="grade-cartoes">
+        <article class="cartao cartao-pais pais-disponivel">
+          <p class="etiqueta">PAÍS 01</p>
+          <h3>Brasil</h3>
+
+          <p>
+            Explore a geografia, a história, a cultura e as curiosidades
+            do Brasil.
+          </p>
+
+          <p class="status-pais">
+            <span class="indicador-status" aria-hidden="true"></span>
+            Disponível
+          </p>
+
+          <a class="link-cartao" href="paises/brasil.html">
+            Explorar o Brasil <span aria-hidden="true">→</span>
+          </a>
+        </article>
+
+        <article class="cartao cartao-pais pais-bloqueado">
+          <p class="etiqueta">PAÍS 02</p>
+          <h3>Estados Unidos</h3>
+
+          <p>
+            Descubra regiões, cidades, culturas e histórias dos
+            Estados Unidos.
+          </p>
+
+          <p class="status-pais">
+            <span class="indicador-status" aria-hidden="true"></span>
+            Bloqueado
+          </p>
+
+          <a class="link-cartao" href="paises/estados-unidos.html">
+            Ver página do país <span aria-hidden="true">→</span>
+          </a>
+        </article>
+      </div>
+
+      <p class="aviso-progresso">
+        Os status são demonstrativos nesta etapa. O desbloqueio real
+        será controlado pelo sistema de progresso do ATLAS.
+      </p>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <a class="logo" href="index.html">ATLAS<span>.</span></a>
+    <p>Ouse ir! Explore o mundo, uma descoberta de cada vez.</p>
+    <small>Projeto educacional ATLAS — MVP 2027.1</small>
+  </footer>
+</body>
+</html>
