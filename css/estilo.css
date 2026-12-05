@@ -301,3 +301,21 @@ a {
     width: 100%;
   }
 }
+
+.status-pais {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin-top: 22px;
+  color: var(--cinza);
+  font-size: 0.9rem;
+  font-weight: 700;
+}
+
+.indicador-status {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background-color: var(--dourado);
+  box-shadow: 0 0 10px rgb(212 175 55 / 35%);
+}
