@@ -319,3 +319,33 @@ a {
   background-color: var(--dourado);
   box-shadow: 0 0 10px rgb(212 175 55 / 35%);
 }
+
+.pais-disponivel {
+  border-top: 3px solid var(--azul-neon);
+}
+
+.pais-bloqueado {
+  border-top: 3px solid var(--dourado);
+  opacity: 0.8;
+}
+
+.pais-disponivel .status-pais {
+  color: var(--azul-neon);
+}
+
+.pais-disponivel .indicador-status {
+  background-color: var(--azul-neon);
+  box-shadow: 0 0 10px rgb(0 191 255 / 35%);
+}
+
+.pais-bloqueado .status-pais {
+  color: var(--dourado);
+}
+
+.pais-bloqueado .indicador-status {
+  background-color: var(--dourado);
+}
+
+.pais-bloqueado .link-cartao {
+  color: var(--dourado);
+}
