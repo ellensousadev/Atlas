@@ -3,74 +3,542 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Explore a geografia, a cultura e os destinos do Brasil no ATLAS.">
-  <title>Brasil | ATLAS</title>
+
+  <meta
+    name="description"
+    content="Conheça o Brasil no ATLAS: dados gerais, história, cultura, natureza e conteúdos para explorar."
+  >
+
+  <title>Brasil — ATLAS</title>
+
   <link rel="stylesheet" href="../css/estilo.css">
 </head>
+
 <body>
   <header class="cabecalho">
-    <a class="logo" href="../index.html">ATLAS<span>.</span></a>
-    <nav aria-label="Navegação principal">
-      <ul class="menu">
-        <li><a href="../index.html">Início</a></li>
-        <li><a href="brasil.html" aria-current="page">Brasil</a></li>
-        <li><a href="estados-unidos.html">Estados Unidos</a></li>
-        <li><a href="israel.html">Israel</a></li>
-      </ul>
+    <a class="logo" href="../index.html" aria-label="ATLAS — página inicial">
+      ATLAS<span>.</span>
+    </a>
+
+    <nav class="menu-principal" aria-label="Menu principal">
+      <a href="../index.html">Início</a>
+      <a href="../explorar.html">Explorar</a>
+      <a href="../paises.html">Países</a>
+      <a href="../sobre.html">Sobre o ATLAS</a>
     </nav>
   </header>
 
   <main>
-    <section class="inicio">
-      <p class="sobretitulo">DESTINO 01 · AMÉRICA DO SUL</p>
-      <h1>Brasil<br><span>Um mundo de diversidade.</span></h1>
-      <p class="descricao">
-        Explore paisagens, culturas e histórias de um país de dimensões continentais.
+    <!-- Apresentação -->
+    <section class="apresentacao" id="inicio">
+      <p class="etiqueta">ATLAS · PAÍS 01</p>
+
+      <p class="bandeira-pais" aria-label="Bandeira do Brasil">🇧🇷</p>
+
+      <h1>Brasil</h1>
+      <p class="slogan">República Federativa do Brasil</p>
+
+      <p class="texto-apresentacao">
+        Um país de dimensões continentais, com grande diversidade
+        cultural, histórica e natural. Explore seus territórios,
+        tradições, cidades e paisagens.
       </p>
-      <a class="botao" href="#sobre">Conhecer o país</a>
+
+      <div class="botoes">
+        <a class="botao botao-principal" href="#categorias">
+          Explorar categorias
+        </a>
+
+        <a class="botao botao-secundario" href="#preparacao">
+          Preparação para entrar
+        </a>
+      </div>
     </section>
 
-    <section class="secao" id="sobre">
-      <p class="sobretitulo">VISÃO GERAL</p>
-      <h2>Sobre o Brasil</h2>
-      <p>
-        O Brasil está localizado na América do Sul e é conhecido por sua
-        diversidade natural, cultural e regional. Sua língua oficial é o português.
+    <!-- Símbolos nacionais -->
+    <section class="secao" id="simbolos">
+      <div class="titulo-secao">
+        <p class="etiqueta">IDENTIDADE NACIONAL</p>
+        <h2>Bandeira e símbolos</h2>
+      </div>
+
+      <div class="grade-cartoes">
+        <article class="cartao">
+          <h3>Bandeira nacional</h3>
+          <p>
+            A bandeira brasileira apresenta um campo verde, um losango
+            amarelo e um círculo azul com estrelas e a faixa
+            “Ordem e Progresso”.
+          </p>
+        </article>
+
+        <article class="cartao">
+          <h3>Outros símbolos nacionais</h3>
+          <p>
+            Os símbolos nacionais incluem o Hino Nacional Brasileiro,
+            as Armas Nacionais e o Selo Nacional.
+          </p>
+        </article>
+
+        <article class="cartao">
+          <h3>Lema</h3>
+          <p>“Ordem e Progresso” é a inscrição presente na bandeira.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Dados gerais -->
+    <section class="secao secao-paises" id="dados-gerais">
+      <div class="titulo-secao">
+        <p class="etiqueta">VISÃO GERAL</p>
+        <h2>Dados gerais</h2>
+      </div>
+
+      <div class="painel-dados">
+        <div>
+          <span>Nome oficial</span>
+          <strong>República Federativa do Brasil</strong>
+        </div>
+
+        <div>
+          <span>Nome usual</span>
+          <strong>Brasil</strong>
+        </div>
+
+        <div>
+          <span>Capital</span>
+          <strong>Brasília</strong>
+        </div>
+
+        <div>
+          <span>Localização</span>
+          <strong>América do Sul</strong>
+        </div>
+
+        <div>
+          <span>Idioma oficial</span>
+          <strong>Português</strong>
+        </div>
+
+        <div>
+          <span>Moeda</span>
+          <strong>Real (BRL)</strong>
+        </div>
+
+        <div>
+          <span>Código telefônico</span>
+          <strong>+55</strong>
+        </div>
+
+        <div>
+          <span>Área territorial</span>
+          <strong>8.515.767 km²</strong>
+        </div>
+
+        <div>
+          <span>População</span>
+          <strong>212.812.405 habitantes (estimativa de 2025)</strong>
+        </div>
+
+        <div>
+          <span>Organização territorial</span>
+          <strong>26 estados e Distrito Federal</strong>
+        </div>
+
+        <div>
+          <span>Regiões</span>
+          <strong>Norte, Nordeste, Centro-Oeste, Sudeste e Sul</strong>
+        </div>
+
+        <div>
+          <span>Localização geográfica</span>
+          <strong>Leste da América do Sul, banhado pelo Atlântico</strong>
+        </div>
+      </div>
+
+      <p class="aviso-progresso">
+        População: estimativa de 2025. Área territorial conforme a ONU.
+        Consulte as fontes ao final da página para detalhes e atualizações.
       </p>
     </section>
 
-    <section class="secao paises" id="geografia">
-      <p class="sobretitulo">TERRITÓRIO E NATUREZA</p>
-      <h2>Geografia e clima</h2>
-      <p>
-        O território brasileiro reúne diferentes paisagens, como florestas,
-        planaltos, planícies, rios e áreas costeiras. O clima varia conforme a região.
+    <!-- Resumo histórico -->
+    <section class="secao" id="historia">
+      <div class="titulo-secao">
+        <p class="etiqueta">PASSADO E MEMÓRIA</p>
+        <h2>Resumo histórico</h2>
+      </div>
+
+      <div class="cartao">
+        <p>
+          Antes da chegada dos portugueses, o território era habitado
+          por diversos povos indígenas. A colonização portuguesa começou
+          no século XVI. O Brasil declarou sua independência em 1822 e
+          tornou-se uma república em 1889. Brasília foi inaugurada como
+          capital federal em 1960. A Constituição de 1988 estabeleceu
+          a atual ordem constitucional.
+        </p>
+      </div>
+    </section>
+
+    <!-- Destaques culturais -->
+    <section class="secao secao-paises" id="cultura">
+      <div class="titulo-secao">
+        <p class="etiqueta">DIVERSIDADE CULTURAL</p>
+        <h2>Destaques culturais</h2>
+      </div>
+
+      <div class="grade-cartoes">
+        <article class="cartao">
+          <h3>Música e dança</h3>
+          <p>
+            Samba, forró, bossa nova, frevo e muitas outras expressões
+            musicais e de dança fazem parte da diversidade cultural brasileira.
+          </p>
+        </article>
+
+        <article class="cartao">
+          <h3>Festas e tradições</h3>
+          <p>
+            Carnaval, festas juninas e celebrações regionais expressam
+            diferentes histórias e tradições do país.
+          </p>
+        </article>
+
+        <article class="cartao">
+          <h3>Gastronomia</h3>
+          <p>
+            A culinária varia entre regiões e reúne ingredientes,
+            técnicas e influências indígenas, africanas, europeias
+            e de outros povos.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Destaques naturais -->
+    <section class="secao" id="natureza">
+      <div class="titulo-secao">
+        <p class="etiqueta">PAISAGENS E BIODIVERSIDADE</p>
+        <h2>Destaques naturais</h2>
+      </div>
+
+      <div class="grade-cartoes">
+        <article class="cartao">
+          <h3>Amazônia</h3>
+          <p>
+            Grande região de floresta tropical e parte importante
+            da bacia do rio Amazonas.
+          </p>
+        </article>
+
+        <article class="cartao">
+          <h3>Pantanal</h3>
+          <p>
+            Uma extensa planície alagável conhecida por sua
+            biodiversidade e ciclos de cheias.
+          </p>
+        </article>
+
+        <article class="cartao">
+          <h3>Cerrado e Mata Atlântica</h3>
+          <p>
+            Biomas com grande diversidade de espécies e paisagens,
+            importantes para a conservação ambiental.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Categorias -->
+    <section class="secao secao-paises" id="categorias">
+      <div class="titulo-secao">
+        <p class="etiqueta">EXPLORE O BRASIL</p>
+        <h2>Conteúdos por categoria</h2>
+        <p>
+          Selecione uma categoria. Os conteúdos detalhados serão
+          desenvolvidos nas próximas etapas.
+        </p>
+      </div>
+
+      <div class="grade-categorias">
+        <a class="cartao atalho-categoria" href="#categoria-identidade">01. Identidade e dados gerais</a>
+        <a class="cartao atalho-categoria" href="#categoria-geografia">02. Geografia</a>
+        <a class="cartao atalho-categoria" href="#categoria-clima">03. Clima e estações</a>
+        <a class="cartao atalho-categoria" href="#categoria-tempo">04. Fusos horários e calendário</a>
+        <a class="cartao atalho-categoria" href="#categoria-historia">05. História e patrimônio</a>
+        <a class="cartao atalho-categoria" href="#categoria-politica">06. Política, leis e sociedade</a>
+        <a class="cartao atalho-categoria" href="#categoria-indicadores">07. IDH e indicadores</a>
+        <a class="cartao atalho-categoria" href="#categoria-economia">08. Economia, moeda e recursos</a>
+        <a class="cartao atalho-categoria" href="#categoria-idiomas">09. Idiomas e comunicação</a>
+        <a class="cartao atalho-categoria" href="#categoria-cultura">10. Cultura e tradições</a>
+        <a class="cartao atalho-categoria" href="#categoria-religiao">11. Religião e lugares sagrados</a>
+        <a class="cartao atalho-categoria" href="#categoria-gastronomia">12. Gastronomia</a>
+        <a class="cartao atalho-categoria" href="#categoria-arte">13. Arte, arquitetura e artesanato</a>
+        <a class="cartao atalho-categoria" href="#categoria-musica">14. Música, dança e moda</a>
+        <a class="cartao atalho-categoria" href="#categoria-cinema">15. Cinema, literatura e citações</a>
+        <a class="cartao atalho-categoria" href="#categoria-ciencia">16. Ciência, tecnologia e inovação</a>
+        <a class="cartao atalho-categoria" href="#categoria-esportes">17. Esportes e competições</a>
+        <a class="cartao atalho-categoria" href="#categoria-profissoes">18. Profissões de destaque</a>
+        <a class="cartao atalho-categoria" href="#categoria-transporte">19. Transporte e mobilidade</a>
+        <a class="cartao atalho-categoria" href="#categoria-cidades">20. Cidades, atrações e instituições</a>
+        <a class="cartao atalho-categoria" href="#categoria-natureza">21. Meio ambiente, fauna, flora e natureza</a>
+        <a class="cartao atalho-categoria" href="#categoria-eventos">22. Eventos e festivais</a>
+        <a class="cartao atalho-categoria" href="#categoria-contexto">23. Crises e contexto contemporâneo</a>
+        <a class="cartao atalho-categoria" href="#categoria-relacoes">24. Alianças e relações internacionais</a>
+        <a class="cartao atalho-categoria" href="#categoria-curiosidades">25. Curiosidades e personalidades</a>
+      </div>
+    </section>
+
+    <!-- Destinos dos atalhos de categoria -->
+    <section class="secao" id="conteudos">
+      <div class="titulo-secao">
+        <p class="etiqueta">CONTEÚDOS EM DESENVOLVIMENTO</p>
+        <h2>Explore cada assunto</h2>
+        <p>
+          Estes espaços serão preenchidos com os conteúdos específicos
+          de cada categoria.
+        </p>
+      </div>
+
+      <div class="grade-cartoes">
+        <article class="cartao" id="categoria-identidade">
+          <h3>01. Identidade e dados gerais</h3>
+          <p>Nome, símbolos, capital, localização e dados básicos.</p>
+        </article>
+
+        <article class="cartao" id="categoria-geografia">
+          <h3>02. Geografia</h3>
+          <p>Território, fronteiras, regiões e relevo.</p>
+        </article>
+
+        <article class="cartao" id="categoria-clima">
+          <h3>03. Clima e estações</h3>
+          <p>Climas e características regionais.</p>
+        </article>
+
+        <article class="cartao" id="categoria-tempo">
+          <h3>04. Fusos horários e calendário</h3>
+          <p>Horários locais, fusos e datas importantes.</p>
+        </article>
+
+        <article class="cartao" id="categoria-historia">
+          <h3>05. História e patrimônio</h3>
+          <p>Períodos históricos, acontecimentos e patrimônio.</p>
+        </article>
+
+        <article class="cartao" id="categoria-politica">
+          <h3>06. Política, leis e sociedade</h3>
+          <p>Organização política, instituições e sociedade.</p>
+        </article>
+
+        <article class="cartao" id="categoria-indicadores">
+          <h3>07. IDH e indicadores</h3>
+          <p>Indicadores sociais e econômicos com ano e fonte.</p>
+        </article>
+
+        <article class="cartao" id="categoria-economia">
+          <h3>08. Economia, moeda e recursos</h3>
+          <p>Moeda, atividades econômicas e recursos naturais.</p>
+        </article>
+
+        <article class="cartao" id="categoria-idiomas">
+          <h3>09. Idiomas e comunicação</h3>
+          <p>Idiomas e expressões úteis.</p>
+        </article>
+
+        <article class="cartao" id="categoria-cultura">
+          <h3>10. Cultura e tradições</h3>
+          <p>Costumes, tradições e práticas culturais.</p>
+        </article>
+
+        <article class="cartao" id="categoria-religiao">
+          <h3>11. Religião e lugares sagrados</h3>
+          <p>Religiões, diversidade e lugares de importância religiosa.</p>
+        </article>
+
+        <article class="cartao" id="categoria-gastronomia">
+          <h3>12. Gastronomia</h3>
+          <p>Pratos, ingredientes e hábitos alimentares.</p>
+        </article>
+
+        <article class="cartao" id="categoria-arte">
+          <h3>13. Arte, arquitetura e artesanato</h3>
+          <p>Expressões artísticas, arquitetura e artesanato.</p>
+        </article>
+
+        <article class="cartao" id="categoria-musica">
+          <h3>14. Música, dança e moda</h3>
+          <p>Gêneros musicais, danças e estilos de vestuário.</p>
+        </article>
+
+        <article class="cartao" id="categoria-cinema">
+          <h3>15. Cinema, literatura e citações</h3>
+          <p>Obras, autores, filmes e produções culturais.</p>
+        </article>
+
+        <article class="cartao" id="categoria-ciencia">
+          <h3>16. Ciência, tecnologia e inovação</h3>
+          <p>Pesquisas, descobertas, tecnologia e inovação.</p>
+        </article>
+
+        <article class="cartao" id="categoria-esportes">
+          <h3>17. Esportes e competições</h3>
+          <p>Modalidades, atletas e competições.</p>
+        </article>
+
+        <article class="cartao" id="categoria-profissoes">
+          <h3>18. Profissões de destaque</h3>
+          <p>Profissões e áreas de atuação relevantes.</p>
+        </article>
+
+        <article class="cartao" id="categoria-transporte">
+          <h3>19. Transporte e mobilidade</h3>
+          <p>Transportes e mobilidade urbana.</p>
+        </article>
+
+        <article class="cartao" id="categoria-cidades">
+          <h3>20. Cidades, atrações e instituições</h3>
+          <p>Cidades, pontos de interesse e instituições.</p>
+        </article>
+
+        <article class="cartao" id="categoria-natureza">
+          <h3>21. Meio ambiente, fauna, flora e natureza</h3>
+          <p>Ecossistemas, espécies e conservação ambiental.</p>
+        </article>
+
+        <article class="cartao" id="categoria-eventos">
+          <h3>22. Eventos e festivais</h3>
+          <p>Festivais, celebrações e eventos culturais.</p>
+        </article>
+
+        <article class="cartao" id="categoria-contexto">
+          <h3>23. Crises e contexto contemporâneo</h3>
+          <p>Temas atuais com contexto e fontes confiáveis.</p>
+        </article>
+
+        <article class="cartao" id="categoria-relacoes">
+          <h3>24. Alianças e relações internacionais</h3>
+          <p>Organizações, acordos e relações entre países.</p>
+        </article>
+
+        <article class="cartao" id="categoria-curiosidades">
+          <h3>25. Curiosidades e personalidades</h3>
+          <p>Fatos curiosos e personalidades importantes.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Preparação para entrar -->
+    <section class="secao secao-paises" id="preparacao">
+      <div class="titulo-secao">
+        <p class="etiqueta">PLANEJE COM RESPONSABILIDADE</p>
+        <h2>Preparação para entrar</h2>
+        <p>
+          Consulte informações sobre documentos, planejamento,
+          saúde, segurança e bagagem.
+        </p>
+      </div>
+
+      <div class="grade-cartoes">
+        <article class="cartao">
+          <h3>Documentos</h3>
+          <p>Passaporte, validade, exigências e contatos oficiais.</p>
+        </article>
+
+        <article class="cartao">
+          <h3>Planejamento</h3>
+          <p>Transporte, hospedagem, orçamento e conectividade.</p>
+        </article>
+
+        <article class="cartao">
+          <h3>Saúde e segurança</h3>
+          <p>Fontes oficiais e contatos de emergência.</p>
+        </article>
+
+        <article class="cartao">
+          <h3>Clima e bagagem</h3>
+          <p>Clima esperado, roupas e itens necessários.</p>
+        </article>
+      </div>
+
+      <p class="aviso-progresso">
+        Informações de viagem podem mudar. Consulte autoridades oficiais
+        antes de viajar. Esta página não substitui orientações oficiais.
       </p>
     </section>
 
-    <section class="secao" id="cultura">
-      <p class="sobretitulo">POVOS E TRADIÇÕES</p>
-      <h2>Cultura brasileira</h2>
-      <p>
-        A cultura brasileira é formada por influências indígenas, africanas,
-        europeias e de muitos outros povos. Música, festas, culinária e tradições
-        variam de uma região para outra.
-      </p>
+    <!-- Atividades -->
+    <section class="secao" id="atividades">
+      <div class="titulo-secao">
+        <p class="etiqueta">APRENDA ATIVAMENTE</p>
+        <h2>Atividades do Brasil</h2>
+        <p>
+          Espaço reservado para desafios de conhecimento e registros
+          de descobertas sobre o país.
+        </p>
+      </div>
+
+      <div class="grade-cartoes">
+        <article class="cartao">
+          <h3>Desafios de conhecimento</h3>
+          <p>Revise e aplique o que aprendeu sobre o Brasil.</p>
+        </article>
+
+        <article class="cartao">
+          <h3>Registro de descobertas</h3>
+          <p>Anote curiosidades e descobertas pessoais.</p>
+        </article>
+      </div>
     </section>
 
-    <section class="secao paises" id="destinos">
-      <p class="sobretitulo">LUGARES PARA DESCOBRIR</p>
-      <h2>Destinos e experiências</h2>
-      <p>
-        Explore cidades, parques naturais, praias, sítios históricos e comunidades
-        que revelam diferentes aspectos do país.
-      </p>
+    <!-- Fontes -->
+    <section class="secao secao-paises" id="fontes">
+      <div class="titulo-secao">
+        <p class="etiqueta">FONTES E CRÉDITOS</p>
+        <h2>Referências consultadas</h2>
+        <p>
+          As fontes ajudam a conferir os dados e aprofundar os assuntos.
+          Registre a data de acesso ao atualizar esta página.
+        </p>
+      </div>
+
+      <div class="cartao">
+        <ul>
+          <li>
+            <a href="https://data.un.org/legacy/en/iso/br.html" target="_blank" rel="noopener noreferrer">
+              ONU — dados gerais do Brasil
+            </a>
+          </li>
+          <li>
+            <a href="https://www.gov.br/mma/pt-br/centrais-de-conteudo/publicacoes/qualidade-ambiental-e-meio-ambiente-urbano/pn-implementacao-pop-atualizacao-2023-en.pdf" target="_blank" rel="noopener noreferrer">
+              Ministério do Meio Ambiente — perfil do país
+            </a>
+          </li>
+          <li>
+            <a href="https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/sirene/publicacoes/relatorios-bienais-de-transparencia-btrs/BRA_BTR1_2024_ENG.pdf" target="_blank" rel="noopener noreferrer">
+              Ministério da Ciência, Tecnologia e Inovação — território e biomas
+            </a>
+          </li>
+          <li>
+            <a href="https://www.gov.br/planalto/pt-br" target="_blank" rel="noopener noreferrer">
+              Presidência da República — informações institucionais
+            </a>
+          </li>
+        </ul>
+
+        <p class="aviso-progresso">
+          Bandeira e símbolos nacionais: consultar também a legislação
+          brasileira sobre os símbolos nacionais.
+        </p>
+      </div>
     </section>
   </main>
 
   <footer class="rodape">
     <a class="logo" href="../index.html">ATLAS<span>.</span></a>
-    <p>Uma jornada de conhecimento pelo mundo.</p>
+    <p>Ouse ir! Explore o mundo, uma descoberta de cada vez.</p>
+    <small>Projeto educacional ATLAS — MVP 2027.1</small>
   </footer>
 </body>
 </html>
