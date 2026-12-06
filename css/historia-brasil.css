@@ -1,0 +1,78 @@
+.pagina-historia {
+  width: min(1100px, 90%);
+  margin: 0 auto;
+}
+
+.pagina-historia .hero {
+  padding: 60px 0 35px;
+}
+
+.pagina-historia .country-section {
+  margin: 35px 0;
+}
+
+.pagina-historia .country-section h2 {
+  margin-bottom: 20px;
+  color: var(--azul-neon, #00bfff);
+}
+
+.history-card {
+  padding: 22px;
+  border: 1px solid var(--borda, #263344);
+  border-radius: 12px;
+  background: var(--painel, #111722);
+}
+
+.history-card h3 {
+  margin-top: 0;
+}
+
+.history-card p:last-child {
+  margin-bottom: 0;
+}
+
+.history-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.timeline {
+  display: grid;
+  gap: 16px;
+}
+
+.timeline-item {
+  display: grid;
+  grid-template-columns: 90px 1fr;
+  gap: 20px;
+  padding: 22px;
+  border: 1px solid var(--borda, #263344);
+  border-radius: 12px;
+  background: var(--painel, #111722);
+}
+
+.timeline-date {
+  color: var(--azul-neon, #00bfff);
+  font-size: 1.2rem;
+  font-weight: bold;
+}
+
+.timeline-item h3 {
+  margin-top: 0;
+}
+
+.timeline-item p {
+  margin-bottom: 0;
+}
+
+@media (max-width: 650px) {
+  .history-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .timeline-item {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+}
