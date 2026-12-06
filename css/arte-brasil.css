@@ -1,0 +1,50 @@
+.pagina-arte {
+  width: min(1100px, 90%);
+  margin: 0 auto;
+}
+
+.pagina-arte .hero {
+  padding: 60px 0 35px;
+}
+
+.pagina-arte .country-section {
+  margin: 35px 0;
+}
+
+.pagina-arte .country-section h2 {
+  margin-bottom: 20px;
+  color: var(--azul-neon, #00bfff);
+}
+
+.arte-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin: 16px 0;
+}
+
+.arte-card {
+  padding: 22px;
+  border: 1px solid var(--borda, #263344);
+  border-radius: 12px;
+  background: var(--painel, #111722);
+}
+
+.arte-card h3 {
+  margin-top: 0;
+}
+
+.arte-card p:last-child {
+  margin-bottom: 0;
+}
+
+.nota-fonte {
+  color: var(--cinza, #aab4c3);
+  font-size: 0.9rem;
+}
+
+@media (max-width: 650px) {
+  .arte-grid {
+    grid-template-columns: 1fr;
+  }
+}
