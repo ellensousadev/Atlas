@@ -1,0 +1,100 @@
+.pagina-curiosidades {
+  width: min(1100px, 90%);
+  margin: 0 auto;
+  padding: 40px 0 60px;
+}
+
+.hero-curiosidades {
+  padding: 48px 32px;
+  margin-bottom: 32px;
+  border-radius: 18px;
+  background: var(--cor-principal, #2f5d50);
+  color: #fff;
+}
+
+.hero-curiosidades .etiqueta {
+  margin-bottom: 12px;
+  font-size: 0.85rem;
+  font-weight: bold;
+  letter-spacing: 0.08em;
+}
+
+.hero-curiosidades h1 {
+  max-width: 750px;
+  margin: 0 0 16px;
+  font-size: clamp(2rem, 5vw, 3rem);
+  line-height: 1.15;
+}
+
+.hero-curiosidades > p:last-child {
+  max-width: 700px;
+  margin: 0;
+  line-height: 1.7;
+}
+
+.conteudo-curiosidades {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.cartao-curiosidades,
+.fontes-curiosidades {
+  padding: 24px;
+  border: 1px solid #dedbd2;
+  border-radius: 14px;
+  background: var(--cor-fundo, #f5f1e8);
+  color: var(--cor-texto, #26332e);
+}
+
+.cartao-curiosidades h2,
+.fontes-curiosidades h2 {
+  margin-top: 0;
+  color: var(--cor-principal, #2f5d50);
+}
+
+.cartao-curiosidades p,
+.fontes-curiosidades li {
+  line-height: 1.7;
+}
+
+.fontes-curiosidades {
+  margin-top: 24px;
+}
+
+.fontes-curiosidades ul {
+  padding-left: 22px;
+}
+
+.fontes-curiosidades a {
+  color: var(--cor-principal, #2f5d50);
+  text-underline-offset: 3px;
+}
+
+.voltar-brasil {
+  display: inline-block;
+  margin-top: 28px;
+  color: var(--cor-principal, #2f5d50);
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.voltar-brasil:hover,
+.fontes-curiosidades a:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 650px) {
+  .pagina-curiosidades {
+    width: min(100% - 32px, 1100px);
+    padding-top: 24px;
+  }
+
+  .hero-curiosidades {
+    padding: 32px 22px;
+  }
+
+  .conteudo-curiosidades {
+    grid-template-columns: 1fr;
+  }
+}
