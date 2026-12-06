@@ -1,0 +1,102 @@
+.pagina-ciencia {
+  width: min(1100px, 90%);
+  margin: 0 auto;
+  padding: 40px 0 60px;
+}
+
+.hero-ciencia {
+  padding: 48px 32px;
+  margin-bottom: 32px;
+  border-radius: 18px;
+  background: var(--cor-principal, #2f5d50);
+  color: #fff;
+}
+
+.hero-ciencia .etiqueta {
+  margin-bottom: 12px;
+  font-size: 0.85rem;
+  font-weight: bold;
+  letter-spacing: 0.08em;
+}
+
+.hero-ciencia h1 {
+  max-width: 750px;
+  margin: 0 0 16px;
+  font-size: clamp(2rem, 5vw, 3rem);
+  line-height: 1.15;
+}
+
+.hero-ciencia > p:last-child {
+  max-width: 700px;
+  margin: 0;
+  line-height: 1.7;
+}
+
+.conteudo-ciencia {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.cartao-ciencia,
+.fontes-ciencia {
+  padding: 24px;
+  border: 1px solid #dedbd2;
+  border-radius: 14px;
+  background: var(--cor-fundo, #f5f1e8);
+  color: var(--cor-texto, #26332e);
+}
+
+.cartao-ciencia h2,
+.fontes-ciencia h2 {
+  margin-top: 0;
+  color: var(--cor-principal, #2f5d50);
+}
+
+.cartao-ciencia p,
+.cartao-ciencia li,
+.fontes-ciencia li {
+  line-height: 1.7;
+}
+
+.cartao-ciencia ul,
+.fontes-ciencia ul {
+  padding-left: 22px;
+}
+
+.fontes-ciencia {
+  margin-top: 24px;
+}
+
+.fontes-ciencia a {
+  color: var(--cor-principal, #2f5d50);
+  text-underline-offset: 3px;
+}
+
+.voltar-brasil {
+  display: inline-block;
+  margin-top: 28px;
+  color: var(--cor-principal, #2f5d50);
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.voltar-brasil:hover,
+.fontes-ciencia a:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 650px) {
+  .pagina-ciencia {
+    width: min(100% - 32px, 1100px);
+    padding-top: 24px;
+  }
+
+  .hero-ciencia {
+    padding: 32px 22px;
+  }
+
+  .conteudo-ciencia {
+    grid-template-columns: 1fr;
+  }
+}
