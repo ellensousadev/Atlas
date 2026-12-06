@@ -1,271 +1,45 @@
-<!DOCTYPE html>
-<html lang="pt-BR">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Política, indicadores e contexto do Brasil | ATLAS</title>
+.pagina-politica {
+  width: min(1100px, 90%);
+  margin: 0 auto;
+}
 
-  <link rel="stylesheet" href="../../css/estilo.css">
-  <link rel="stylesheet" href="../../css/politica-brasil.css">
-</head>
+.pagina-politica .hero {
+  padding: 60px 0 35px;
+}
 
-<body>
-  <header class="site-header">
-    <a class="logo" href="../../index.html">ATLAS</a>
+.pagina-politica .country-section {
+  margin: 35px 0;
+}
 
-    <nav aria-label="Navegação principal">
-      <a href="../../index.html">Início</a>
-      <a href="../../paises.html">Países</a>
-      <a href="../../missoes/index.html">Missões</a>
-    </nav>
-  </header>
+.pagina-politica .country-section h2 {
+  margin-bottom: 20px;
+  color: var(--azul-neon, #00bfff);
+}
 
-  <main class="pagina-politica">
-    <section class="hero">
-      <p class="eyebrow">Brasil · Página 04</p>
-      <h1>Política, indicadores e contexto</h1>
-      <p>
-        Conheça a organização política do Brasil, seus indicadores
-        sociais e econômicos e sua participação no cenário internacional.
-      </p>
-    </section>
+.politica-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin: 16px 0;
+}
 
-    <section class="country-section" id="politica">
-      <h2>Política, leis e sociedade</h2>
+.politica-card {
+  padding: 22px;
+  border: 1px solid var(--borda, #263344);
+  border-radius: 12px;
+  background: var(--painel, #111722);
+}
 
-      <article class="politica-card">
-        <h3>Forma de governo</h3>
-        <p>
-          O Brasil é uma república federativa presidencialista.
-          O poder público é organizado em três Poderes: Executivo,
-          Legislativo e Judiciário.
-        </p>
-      </article>
+.politica-card h3 {
+  margin-top: 0;
+}
 
-      <div class="politica-grid">
-        <article class="politica-card">
-          <h3>Poder Executivo</h3>
-          <p>
-            É responsável pela administração pública. No âmbito federal,
-            é chefiado pelo presidente da República.
-          </p>
-        </article>
+.politica-card p:last-child {
+  margin-bottom: 0;
+}
 
-        <article class="politica-card">
-          <h3>Poder Legislativo</h3>
-          <p>
-            No nível federal, é exercido pelo Congresso Nacional,
-            composto pela Câmara dos Deputados e pelo Senado Federal.
-          </p>
-        </article>
-
-        <article class="politica-card">
-          <h3>Poder Judiciário</h3>
-          <p>
-            Atua na aplicação das leis e na resolução de conflitos,
-            conforme a Constituição e as normas brasileiras.
-          </p>
-        </article>
-
-        <article class="politica-card">
-          <h3>Organização federativa</h3>
-          <p>
-            A Federação é formada pela União, pelos estados,
-            pelo Distrito Federal e pelos municípios.
-          </p>
-        </article>
-      </div>
-
-      <article class="politica-card">
-        <h3>Constituição e direitos</h3>
-        <p>
-          A Constituição Federal de 1988 é a principal lei do país.
-          Ela estabelece a organização do Estado e reconhece direitos
-          e garantias fundamentais.
-        </p>
-        <p>
-          Visitantes devem respeitar as leis brasileiras e as regras
-          específicas de cada local ou atividade.
-        </p>
-      </article>
-    </section>
-
-    <section class="country-section" id="indicadores">
-      <h2>IDH e indicadores</h2>
-
-      <p>
-        Indicadores ajudam a compreender condições de vida e diferenças
-        entre regiões. Seus valores variam conforme o ano e a fonte
-        utilizada.
-      </p>
-
-      <div class="politica-grid">
-        <article class="politica-card">
-          <h3>IDH</h3>
-          <p>
-            O Índice de Desenvolvimento Humano considera dimensões
-            relacionadas à saúde, à educação e à renda.
-          </p>
-        </article>
-
-        <article class="politica-card">
-          <h3>Educação</h3>
-          <p>
-            Indicadores como alfabetização, frequência escolar e anos
-            de estudo ajudam a analisar o acesso à educação.
-          </p>
-        </article>
-
-        <article class="politica-card">
-          <h3>Saúde</h3>
-          <p>
-            Expectativa de vida, acesso a serviços de saúde e
-            mortalidade são exemplos de indicadores usados em análises.
-          </p>
-        </article>
-
-        <article class="politica-card">
-          <h3>Economia e emprego</h3>
-          <p>
-            Renda, emprego, inflação e atividade econômica ajudam
-            a acompanhar a situação econômica do país.
-          </p>
-        </article>
-
-        <article class="politica-card">
-          <h3>Infraestrutura</h3>
-          <p>
-            O acesso a saneamento, energia, transporte e internet
-            influencia as condições de vida e as oportunidades.
-          </p>
-        </article>
-
-        <article class="politica-card">
-          <h3>Desigualdades</h3>
-          <p>
-            Indicadores podem revelar diferenças de renda e acesso
-            a serviços entre regiões e grupos da população.
-          </p>
-        </article>
-      </div>
-    </section>
-
-    <section class="country-section" id="contexto">
-      <h2>Crises e contexto contemporâneo</h2>
-
-      <article class="politica-card">
-        <p>
-          O Brasil enfrenta desafios sociais, econômicos e ambientais
-          que variam ao longo do tempo e entre as regiões.
-          Para compreender cada situação, é importante consultar
-          dados atualizados e identificar o período a que se referem.
-        </p>
-      </article>
-
-      <div class="politica-grid">
-        <article class="politica-card">
-          <h3>Desafios sociais</h3>
-          <p>
-            Desigualdade, pobreza e acesso a serviços públicos são
-            temas relevantes para compreender a sociedade brasileira.
-          </p>
-        </article>
-
-        <article class="politica-card">
-          <h3>Desastres e recuperação</h3>
-          <p>
-            Secas, enchentes e outros eventos extremos podem afetar
-            comunidades. A prevenção e a recuperação envolvem
-            diferentes níveis de governo e a sociedade.
-          </p>
-        </article>
-
-        <article class="politica-card">
-          <h3>Informação e contexto</h3>
-          <p>
-            Ao estudar uma crise, verifique a data da informação,
-            a região afetada e a fonte dos dados.
-          </p>
-        </article>
-      </div>
-    </section>
-
-    <section class="country-section" id="relacoes">
-      <h2>Alianças e relações internacionais</h2>
-
-      <div class="politica-grid">
-        <article class="politica-card">
-          <h3>Organizações internacionais</h3>
-          <p>
-            O Brasil participa de organizações internacionais,
-            incluindo a Organização das Nações Unidas (ONU).
-          </p>
-        </article>
-
-        <article class="politica-card">
-          <h3>Mercosul</h3>
-          <p>
-            O Brasil é membro fundador do Mercosul, bloco que promove
-            a integração entre países da América do Sul.
-          </p>
-        </article>
-
-        <article class="politica-card">
-          <h3>Cooperação e diplomacia</h3>
-          <p>
-            As relações internacionais envolvem diplomacia,
-            comércio, cooperação científica e temas ambientais.
-          </p>
-        </article>
-      </div>
-    </section>
-
-    <section class="country-section">
-      <h2>Continuar explorando</h2>
-      <a class="button" href="../../paises/brasil.html">
-        Voltar à página do Brasil
-      </a>
-    </section>
-
-    <section class="country-section">
-      <h2>Fontes e créditos</h2>
-      <ul>
-        <li>
-          <a href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
-             target="_blank" rel="noopener noreferrer">
-            Presidência da República — Constituição Federal
-          </a>
-        </li>
-        <li>
-          <a href="https://www.ibge.gov.br/"
-             target="_blank" rel="noopener noreferrer">
-            IBGE — Indicadores sociais e econômicos
-          </a>
-        </li>
-        <li>
-          <a href="https://www.undp.org/pt/brazil"
-             target="_blank" rel="noopener noreferrer">
-            PNUD Brasil — Desenvolvimento humano
-          </a>
-        </li>
-        <li>
-          <a href="https://www.gov.br/mre/pt-br"
-             target="_blank" rel="noopener noreferrer">
-            Ministério das Relações Exteriores
-          </a>
-        </li>
-        <li>
-          <a href="https://www.mercosur.int/pt-br/"
-             target="_blank" rel="noopener noreferrer">
-            Mercosul — Informações institucionais
-          </a>
-        </li>
-      </ul>
-    </section>
-  </main>
-
-  <footer class="site-footer">
-    <p>ATLAS — Ouse ir!</p>
-  </footer>
-</body>
-</html>
+@media (max-width: 650px) {
+  .politica-grid {
+    grid-template-columns: 1fr;
+  }
+}
