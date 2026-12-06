@@ -1,0 +1,45 @@
+.pagina-cultura {
+  width: min(1100px, 90%);
+  margin: 0 auto;
+}
+
+.pagina-cultura .hero {
+  padding: 60px 0 35px;
+}
+
+.pagina-cultura .country-section {
+  margin: 35px 0;
+}
+
+.pagina-cultura .country-section h2 {
+  margin-bottom: 20px;
+  color: var(--azul-neon, #00bfff);
+}
+
+.cultura-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin: 16px 0;
+}
+
+.cultura-card {
+  padding: 22px;
+  border: 1px solid var(--borda, #263344);
+  border-radius: 12px;
+  background: var(--painel, #111722);
+}
+
+.cultura-card h3 {
+  margin-top: 0;
+}
+
+.cultura-card p:last-child {
+  margin-bottom: 0;
+}
+
+@media (max-width: 650px) {
+  .cultura-grid {
+    grid-template-columns: 1fr;
+  }
+}
