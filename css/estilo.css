@@ -417,3 +417,91 @@ a {
     grid-template-columns: 1fr;
   }
 }
+
+/* DIÁRIO DE BORDO */
+
+.conteudo {
+  width: min(900px, 90%);
+  margin: 40px auto;
+  padding: 30px;
+  background-color: var(--branco, #ffffff);
+  border: 1px solid #e2e5df;
+  border-radius: 14px;
+  box-shadow: 0 4px 14px rgba(32, 63, 53, 0.08);
+}
+
+.conteudo h2 {
+  margin-top: 0;
+  color: var(--verde-escuro, #203f35);
+}
+
+.conteudo form {
+  display: grid;
+  gap: 20px;
+}
+
+.conteudo form > div {
+  display: grid;
+  gap: 8px;
+}
+
+.conteudo label {
+  font-weight: bold;
+  color: var(--texto, #28342e);
+}
+
+.conteudo input,
+.conteudo select,
+.conteudo textarea {
+  width: 100%;
+  padding: 12px;
+  font: inherit;
+  color: var(--texto, #28342e);
+  background-color: #fff;
+  border: 1px solid #cbd2cc;
+  border-radius: 8px;
+}
+
+.conteudo input:focus,
+.conteudo select:focus,
+.conteudo textarea:focus {
+  outline: 2px solid var(--verde, #3f6655);
+  border-color: transparent;
+}
+
+.conteudo textarea {
+  resize: vertical;
+}
+
+.conteudo button {
+  justify-self: start;
+  padding: 12px 24px;
+  color: #fff;
+  font: inherit;
+  font-weight: bold;
+  background-color: var(--verde-escuro, #203f35);
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.conteudo button:hover {
+  background-color: var(--verde, #3f6655);
+}
+
+#lista-registros {
+  padding: 18px;
+  background-color: #f7f3e9;
+  border-radius: 8px;
+}
+
+@media (max-width: 600px) {
+  .conteudo {
+    width: 92%;
+    padding: 20px;
+  }
+
+  .conteudo button {
+    width: 100%;
+  }
+}
