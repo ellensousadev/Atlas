@@ -420,24 +420,89 @@ a {
 
 /* DIÁRIO DE BORDO */
 
+/* Cabeçalho e navegação */
+.site-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 22px 8%;
+  border-bottom: 1px solid var(--borda);
+}
+
+.site-header .logo {
+  color: var(--branco);
+  font-size: 1.6rem;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.site-header nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 22px;
+}
+
+.site-header nav a {
+  color: var(--cinza);
+  font-size: 0.95rem;
+}
+
+.site-header nav a:hover {
+  color: var(--azul-neon);
+}
+
+/* Apresentação */
+.hero {
+  min-height: 300px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 70px 12%;
+  background:
+    radial-gradient(ellipse at top right, #12304a 0%, transparent 45%),
+    var(--preto);
+}
+
+.hero > p:first-child {
+  margin: 0 0 12px;
+  color: var(--azul-neon);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.hero h1 {
+  margin: 0;
+  font-size: clamp(2.4rem, 6vw, 4rem);
+  line-height: 1.1;
+}
+
+.hero > p:last-child {
+  max-width: 600px;
+  color: var(--cinza);
+}
+
+/* Seções e formulário */
 .conteudo {
-  width: min(900px, 90%);
-  margin: 40px auto;
-  padding: 30px;
-  background-color: var(--branco, #ffffff);
-  border: 1px solid #e2e5df;
-  border-radius: 14px;
-  box-shadow: 0 4px 14px rgba(32, 63, 53, 0.08);
+  width: min(900px, 84%);
+  margin: 0 auto;
+  padding: 55px 0;
 }
 
 .conteudo h2 {
-  margin-top: 0;
-  color: var(--verde-escuro, #203f35);
+  margin: 0 0 28px;
+  font-size: clamp(1.8rem, 4vw, 2.5rem);
 }
 
 .conteudo form {
   display: grid;
-  gap: 20px;
+  gap: 22px;
+  padding: 30px;
+  border: 1px solid var(--borda);
+  border-radius: 10px;
+  background-color: var(--painel);
 }
 
 .conteudo form > div {
@@ -446,27 +511,32 @@ a {
 }
 
 .conteudo label {
-  font-weight: bold;
-  color: var(--texto, #28342e);
+  color: var(--branco);
+  font-weight: 700;
 }
 
 .conteudo input,
 .conteudo select,
 .conteudo textarea {
   width: 100%;
-  padding: 12px;
+  padding: 13px 14px;
+  border: 1px solid var(--borda);
+  border-radius: 6px;
+  background-color: var(--preto);
+  color: var(--branco);
   font: inherit;
-  color: var(--texto, #28342e);
-  background-color: #fff;
-  border: 1px solid #cbd2cc;
-  border-radius: 8px;
+}
+
+.conteudo input::placeholder,
+.conteudo textarea::placeholder {
+  color: var(--cinza);
 }
 
 .conteudo input:focus,
 .conteudo select:focus,
 .conteudo textarea:focus {
-  outline: 2px solid var(--verde, #3f6655);
-  border-color: transparent;
+  outline: 2px solid var(--azul-neon);
+  outline-offset: 2px;
 }
 
 .conteudo textarea {
@@ -475,29 +545,75 @@ a {
 
 .conteudo button {
   justify-self: start;
-  padding: 12px 24px;
-  color: #fff;
+  padding: 13px 22px;
+  border: 1px solid var(--azul-neon);
+  border-radius: 6px;
+  background-color: var(--azul-neon);
+  color: var(--preto);
   font: inherit;
-  font-weight: bold;
-  background-color: var(--verde-escuro, #203f35);
-  border: none;
-  border-radius: 8px;
+  font-weight: 700;
   cursor: pointer;
+  transition: transform 0.2s, background-color 0.2s;
 }
 
 .conteudo button:hover {
-  background-color: var(--verde, #3f6655);
+  transform: translateY(-2px);
+  background-color: var(--azul-claro);
 }
 
+/* Área de registros */
 #lista-registros {
-  padding: 18px;
-  background-color: #f7f3e9;
-  border-radius: 8px;
+  min-height: 80px;
+  padding: 24px;
+  border: 1px solid var(--borda);
+  border-radius: 10px;
+  background-color: var(--painel);
+  color: var(--cinza);
 }
 
-@media (max-width: 600px) {
+/* Rodapé */
+.site-footer {
+  padding: 35px 8%;
+  border-top: 1px solid var(--borda);
+  text-align: center;
+}
+
+.site-footer p,
+.site-footer small {
+  color: var(--cinza);
+}
+
+/* Responsividade */
+@media (max-width: 800px) {
+  .site-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .hero {
+    min-height: auto;
+    padding: 70px 8%;
+  }
+
   .conteudo {
-    width: 92%;
+    width: 84%;
+  }
+}
+
+@media (max-width: 480px) {
+  .site-header nav {
+    gap: 12px;
+  }
+
+  .site-header nav a {
+    font-size: 0.9rem;
+  }
+
+  .conteudo {
+    width: 90%;
+  }
+
+  .conteudo form {
     padding: 20px;
   }
 
