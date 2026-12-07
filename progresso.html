@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta
+    name="description"
+    content="Acompanhe seu progresso, suas missões e suas conquistas no ATLAS."
+  >
+
+  <title>Meu Progresso — ATLAS</title>
+  <link rel="stylesheet" href="css/estilo.css">
+</head>
+
+<body>
+  <header class="cabecalho">
+    <a class="logo" href="index.html" aria-label="ATLAS — página inicial">
+      ATLAS<span>.</span>
+    </a>
+
+    <nav class="menu-principal" aria-label="Menu principal">
+      <a href="index.html">Início</a>
+      <a href="explorar.html">Explorar</a>
+      <a href="paises.html">Países</a>
+      <a href="missoes/index.html">Missões</a>
+      <a href="progresso.html" aria-current="page">Meu Progresso</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Apresentação -->
+    <section class="apresentacao">
+      <p class="etiqueta">SUA JORNADA</p>
+
+      <h1>Meu Progresso</h1>
+
+      <p class="texto-apresentacao">
+        Acompanhe suas conquistas, veja o quanto já avançou
+        e continue sua jornada pelo ATLAS.
+      </p>
+    </section>
+
+    <!-- Resumo do progresso -->
+    <section class="secao" id="resumo">
+      <div class="titulo-secao">
+        <p class="etiqueta">VISÃO GERAL</p>
+        <h2>Seu progresso atual</h2>
+      </div>
+
+      <div class="grade-cartoes">
+        <article class="cartao">
+          <p class="etiqueta">EXPERIÊNCIA</p>
+          <h3>0 XP</h3>
+          <p>Total de experiência conquistada.</p>
+        </article>
+
+        <article class="cartao">
+          <p class="etiqueta">NÍVEL</p>
+          <h3>Nível 1</h3>
+          <p>Seu nível atual na jornada.</p>
+        </article>
+
+        <article class="cartao">
+          <p class="etiqueta">CARTEIRA VIRTUAL</p>
+          <h3>US$ 0 virtuais</h3>
+          <p>Saldo disponível para desbloquear destinos.</p>
+        </article>
+
+        <article class="cartao">
+          <p class="etiqueta">MISSÕES</p>
+          <h3>0 concluídas</h3>
+          <p>Total de missões finalizadas.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Nível e progresso -->
+    <section class="secao secao-paises" id="nivel">
+      <div class="titulo-secao">
+        <p class="etiqueta">PRÓXIMA CONQUISTA</p>
+        <h2>Seu nível</h2>
+      </div>
+
+      <div class="cartao">
+        <h3>Nível 1</h3>
+
+        <p>
+          Continue realizando missões para conquistar XP
+          e avançar para o próximo nível.
+        </p>
+
+        <p><strong>0 XP conquistados</strong></p>
+
+        <p>
+          A barra de progresso será ativada quando o sistema
+          de níveis estiver implementado.
+        </p>
+      </div>
+    </section>
+
+    <!-- Países desbloqueados -->
+    <section class="secao" id="paises">
+      <div class="titulo-secao">
+        <p class="etiqueta">DESTINOS</p>
+        <h2>Países desbloqueados</h2>
+      </div>
+
+      <div class="grade-cartoes">
+        <article class="cartao">
+          <h3>Brasil</h3>
+          <p>Destino inicial da sua jornada.</p>
+          <p><strong>Disponível</strong></p>
+          <a class="botao botao-secundario" href="paises/brasil.html">
+            Explorar Brasil
+          </a>
+        </article>
+
+        <article class="cartao">
+          <h3>Estados Unidos</h3>
+          <p>Destino que poderá ser desbloqueado com moeda virtual.</p>
+          <p><strong>Ainda bloqueado</strong></p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Emblemas -->
+    <section class="secao secao-paises" id="emblemas">
+      <div class="titulo-secao">
+        <p class="etiqueta">CONQUISTAS</p>
+        <h2>Meus emblemas</h2>
+      </div>
+
+      <div class="grade-cartoes">
+        <article class="cartao">
+          <h3>Primeiros passos</h3>
+          <p>Conquiste seu primeiro emblema ao concluir uma missão.</p>
+          <p><strong>Ainda não conquistado</strong></p>
+        </article>
+
+        <article class="cartao">
+          <h3>Explorador iniciante</h3>
+          <p>Desbloqueie um novo destino para conquistar este emblema.</p>
+          <p><strong>Ainda não conquistado</strong></p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Histórico -->
+    <section class="secao" id="historico">
+      <div class="titulo-secao">
+        <p class="etiqueta">SUAS ATIVIDADES</p>
+        <h2>Histórico de progresso</h2>
+        <p>Veja suas missões e conquistas recentes.</p>
+      </div>
+
+      <div class="cartao">
+        <p>
+          Seu histórico aparecerá aqui quando você começar
+          a concluir missões.
+        </p>
+
+        <a class="botao botao-principal" href="missoes/index.html">
+          Ver missões
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <a class="logo" href="index.html">ATLAS<span>.</span></a>
+    <p>Ouse ir! Explore o mundo, uma descoberta de cada vez.</p>
+    <small>Projeto educacional ATLAS — MVP 2027.1</small>
+  </footer>
+</body>
+</html>
