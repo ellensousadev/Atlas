@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Diário de Bordo | ATLAS</title>
+
+  <link rel="stylesheet" href="css/estilo.css">
+</head>
+
+<body>
+
+  <header class="site-header">
+    <a href="index.html" class="logo">ATLAS</a>
+
+    <nav>
+      <a href="index.html">Início</a>
+      <a href="progresso.html">Meu Progresso</a>
+      <a href="diario.html">Diário de Bordo</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <p>REGISTRE SUA JORNADA</p>
+      <h1>Diário de Bordo</h1>
+      <p>
+        Guarde suas descobertas, experiências e memórias
+        durante a exploração dos países.
+      </p>
+    </section>
+
+    <section class="conteudo">
+      <h2>Novo registro</h2>
+
+      <form>
+        <div>
+          <label for="pais">País</label>
+          <select id="pais" name="pais" required>
+            <option value="">Selecione um país</option>
+            <option value="Brasil">Brasil</option>
+            <option value="Estados Unidos">Estados Unidos</option>
+          </select>
+        </div>
+
+        <div>
+          <label for="local">Cidade ou atração</label>
+          <input
+            type="text"
+            id="local"
+            name="local"
+            placeholder="Ex.: Rio de Janeiro"
+            required
+          >
+        </div>
+
+        <div>
+          <label for="data">Data da visita</label>
+          <input type="date" id="data" name="data" required>
+        </div>
+
+        <div>
+          <label for="aprendizado">O que aprendi?</label>
+          <textarea
+            id="aprendizado"
+            name="aprendizado"
+            rows="4"
+            placeholder="Registre algo que descobriu..."
+          ></textarea>
+        </div>
+
+        <div>
+          <label for="comidas">Comidas que experimentei</label>
+          <textarea
+            id="comidas"
+            name="comidas"
+            rows="3"
+            placeholder="Registre comidas e sabores..."
+          ></textarea>
+        </div>
+
+        <div>
+          <label for="memorias">Memórias</label>
+          <textarea
+            id="memorias"
+            name="memorias"
+            rows="4"
+            placeholder="Registre momentos especiais..."
+          ></textarea>
+        </div>
+
+        <div>
+          <label for="avaliacao">Avaliação da experiência</label>
+          <select id="avaliacao" name="avaliacao">
+            <option value="">Selecione uma avaliação</option>
+            <option value="5">5 — Excelente</option>
+            <option value="4">4 — Muito boa</option>
+            <option value="3">3 — Boa</option>
+            <option value="2">2 — Regular</option>
+            <option value="1">1 — Ruim</option>
+          </select>
+        </div>
+
+        <button type="submit">Salvar registro</button>
+      </form>
+    </section>
+
+    <section class="conteudo">
+      <h2>Meus registros</h2>
+
+      <div id="lista-registros">
+        <p>Seus registros aparecerão aqui quando a função de salvamento for implementada.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>ATLAS — Sua jornada, suas descobertas.</p>
+  </footer>
+
+</body>
+</html>
